@@ -8,7 +8,7 @@ Below are the brief description and requirements for DOR for each type of ticket
 
 ### General
 
-These should be present in all ticket types for DOR:
+These should be fulfilled in all types of tickets:
 
 * Pointed (except Epics, see below)
 * One of the types below added as a label
@@ -18,7 +18,7 @@ These should be present in all ticket types for DOR:
 * Team understands and agrees upon the content & context
 * Labeled as Ready
 
-All tickets have to adhere to the structure below (Additions/Special cases will be described for each type later.):
+All tickets have to adhere to the structure below:
 
 * One-line summary (optional)
 * Reason
@@ -26,16 +26,18 @@ All tickets have to adhere to the structure below (Additions/Special cases will 
 * Acceptance Criteria
 * Outcome
 
+Now we will explain each ticket type, as well as the additions and special cases to DOR for each type.
+
 ### Features
-Features are tickets, which we develop a new functionality or extend it within the scope of the project. Some example features could be improving the experimental pipeline, standardizing data preprocessing, creating an online demo, and automating the evaluation. Typically they would involve finalizing a repeatable/re-runnable deliverable, e.g. code.
+Features are tickets, where we develop a new functionality or extend a functionality. A feature ticket could be about improving the experimental pipeline, standardizing data preprocessing, creating an online demo, or automating the evaluation step. Typically, these would involve finalizing a repeatable/re-runnable deliverable, for example, written code.
 
-In addition to the criteria for general tickets, a feature ticket should include
+In addition to the general criteria, in a feature ticket:
 
-* Acceptance criteria should clarify __Unit tests__ and __Integration tests__ even if there are none.
-* Outcome should clarify __deliverables__ (code, process etc.) and __documentation__, if applicable
+* The acceptance criteria should clarify __unit tests__ and __integration tests__ even if there are none.
+* The outcome should clarify the __deliverables__ (code, process etc.) and __documentation__, where applicable.
 
 ### Tasks
-DescriptionXX
+Tasks are ad-hoc or one time jobs. That require
 
 * Outcome should clarify __deliverables__ (code, process etc.) and __documentation__, if applicable.
 
