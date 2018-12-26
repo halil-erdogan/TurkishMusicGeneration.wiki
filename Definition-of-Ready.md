@@ -12,6 +12,7 @@ These should be fulfilled in all types of tickets:
 
 * Pointed (except Epics, see below)
 * One of the types below added as a label
+* Priority (except Epics) assigned as a label
 * Assigned to a person
 * Added to a Sprint
 * Dependencies linked (if applicable)
