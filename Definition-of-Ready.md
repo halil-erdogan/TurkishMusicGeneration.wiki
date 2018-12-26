@@ -49,6 +49,8 @@ A Bug fixes is a correction to an error, flaw, failure or fault in a computer pr
 ### Spike
 Spikes are research tickets, where we try to define a problem, identify possible solutions, or try out a new tool/method. Spikes typically answer how we should progress on an issue, e.g. how to complete a task or which feature to implement.
 
+* Design ought to include a summary as a list of questions to be answered, for the sake of clarity.
+
 ### Epic
 Epics are tickets which group other tickets with relevant aims. Epics have to align with Sprint goals, or a recurring type of work (e.g. "Management tickets"). Each ticket should have a single epic.
 
