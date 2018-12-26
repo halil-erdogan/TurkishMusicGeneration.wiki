@@ -19,4 +19,4 @@ Below are the criteria of the types of tickets defined in Definition of Ready (n
 * The bug cannot be reproduced anymore (and the problem is actually fixed). 
 
 ### Epic
-* All tickets in the Epic are completed.
+* All tickets in the Epic are closed.
