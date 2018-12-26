@@ -4,7 +4,7 @@ The definition of ready facilitates the communication and understanding about th
 
 The current DOR has been created from the discussions, which took place in [Sprint 0](../milestone/1) between [@sertansenturk](https://github.com/sertansenturk) and [@hedonistrh](https://github.com/hedonistrh).
 
-The types of tickets we decided are: _Feature, Task, Below, Bug Fix, Spike, Epic_. Below are the brief description and requirements for DOR for each type of ticket.
+The types of tickets we decided are: [Feature](#feature), [Task](#task), [Bug Fix](#bug-fix), [Spike](#spike), [Epic](#epic). Below are the brief description and requirements for DOR for each type of ticket.
 
 ### General
 
