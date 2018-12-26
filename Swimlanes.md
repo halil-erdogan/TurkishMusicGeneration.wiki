@@ -4,7 +4,7 @@ Swimlanes typically follow the consensus built around [Definition of Ready](../D
 
 Below you can find the swimlanes, and what each (type of) ticket has to fulfil to progress to the next lane.
 
-[Epic](#epic) | [Backlog](#backlog) | [Sprint Backlog](#Sprint-Backlog) | [In Progress](#In-Progress) | [Under Review](#Under Review) | [Integration](#Integration) | [Closed](#Closed)
+[Epic](#epic) | [Backlog](#backlog) | [Sprint Backlog](#Sprint-Backlog) | [In Progress](#In-Progress) | [Under Review](#Under-Review) | [Integration](#Integration) | [Closed](#Closed)
 
 ### Epic
 
