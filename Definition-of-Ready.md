@@ -45,7 +45,7 @@ Tasks are ad-hoc or one time jobs. Exploring data/results, re-running experiment
 ### Bug fix
 A Bug fixes is a correction to an error, flaw, failure or fault in a computer program or system that causes it to produce an incorrect or unexpected result, or to behave in unintended ways.
 
-* Bug fixes have a _Steps to Reproduce_
+* Bug fixes have a _Steps to Reproduce_ and _Expected Behavior_ instead of _Reason_
 
 ### Spike
 Spikes are research tickets, where we try to define a problem, identify possible solutions, or try out a new tool/method. Spikes typically answer how we should progress on an issue, e.g. how to complete a task or which feature to implement.
