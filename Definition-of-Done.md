@@ -1,23 +1,22 @@
+Definition of Done (DOD) defines a list of criteria which must be met before the team considers a ticket is "done".
 
-	All
-		Documentation, if applicable
-		Review
+Below are the criteria of the types of tickets defined in Definition of Ready (namely, [Feature](#feature), [Task](#task), [Bug Fix](#bug-fix), [Spike](#spike), [Epic](#epic)).
 
-	Features
-		Code
-			Unittest
-			Integration tests
+### General
+* The ticket should be reviewed by at least one person other than the assignee.
+* The documentation should be done, if applicable. The documentation may not be a full write-up. It may as well be inline code documentation, or a comment in the ticket.
 
-	Task
-		Deliverables
+### Feature
+* Code should have _Unit Tests_ and _Integration Tests_, where applicable.
 
-	Spike
-		Research question(s) answered adequately
-			Question: Answer stream
+### Task
+* The deliverables (scripts, figures etc.) should be attached or linked to the ticket.
 
-	Bug fix
-		Bug fixed
+### Spike 
+* Each question in the Spike should be adequately answered, i.e. the answer should lead the next action (Task, Feature etc.) unambiguously or explicitly address anything that is still not well understood. The answer does not need to be written to the ticket; we may simply link to the (written) description of the next ticket.
 
-	Epic
-		Completion of tickets
+### Bug Fix
+* The bug cannot be reproduced anymore (and the problem is actually fixed). 
 
+### Epic
+* All tickets in the Epic are completed.
