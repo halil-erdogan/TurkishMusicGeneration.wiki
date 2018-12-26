@@ -4,7 +4,7 @@ The definition of ready facilitates the communication and understanding about th
 
 The current DOR has been created from the discussions, which took place in [Sprint 0](../milestone/1) between [@sertansenturk](https://github.com/sertansenturk) and [@hedonistrh](https://github.com/hedonistrh).
 
-Below are the brief description and requirements for DOR for each type of ticket.
+The types of tickets we decided are: _Feature, Task, Below, Bug Fix, Spike, Epic_. Below are the brief description and requirements for DOR for each type of ticket.
 
 ### General
 
@@ -28,7 +28,7 @@ All tickets have to adhere to the structure below:
 
 Now we will explain each ticket type, as well as the additions and special cases to DOR for each type.
 
-### Features
+### Feature
 Features are tickets, where we develop a new functionality or extend a functionality. A feature ticket could be about improving the experimental pipeline, standardizing data preprocessing, creating an online demo, or automating the evaluation step. Typically, these would involve finalizing a repeatable/re-runnable deliverable, for example, written code.
 
 In addition to the general criteria, in a feature ticket:
@@ -36,7 +36,7 @@ In addition to the general criteria, in a feature ticket:
 * The acceptance criteria should clarify __unit tests__ and __integration tests__ even if there are none.
 * The outcome should clarify the __deliverables__ (code, process etc.) and __documentation__, where applicable.
 
-### Tasks
+### Task
 Tasks are ad-hoc or one time jobs. Exploring data/results, re-running experiments, creating a demo, creating visualizations, or writing a blog post may all be considered as a task.
 
 * Outcome should clarify __deliverables__ (scripts, process etc.) and __documentation__, if applicable.
@@ -49,7 +49,7 @@ A Bug fixes is a correction to an error, flaw, failure or fault in a computer pr
 ### Spike
 Spikes are research tickets, where we try to define a problem, identify possible solutions, or try out a new tool/method. Spikes typically answer how we should progress on an issue, e.g. how to complete a task or which feature to implement.
 
-### Epics
+### Epic
 Epics are tickets which group other tickets with relevant aims. Epics have to align with Sprint goals, or a recurring type of work (e.g. "Management tickets"). Each ticket should have a single epic.
 
 * Epics only have a description.
