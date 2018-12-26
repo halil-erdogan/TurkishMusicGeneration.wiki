@@ -37,87 +37,20 @@ In addition to the general criteria, in a feature ticket:
 * The outcome should clarify the __deliverables__ (code, process etc.) and __documentation__, where applicable.
 
 ### Tasks
-Tasks are ad-hoc or one time jobs. That require
+Tasks are ad-hoc or one time jobs. Exploring data/results, re-running experiments, creating a demo, creating visualizations, or writing a blog post may all be considered as a task.
 
-* Outcome should clarify __deliverables__ (code, process etc.) and __documentation__, if applicable.
+* Outcome should clarify __deliverables__ (scripts, process etc.) and __documentation__, if applicable.
 
-### Bug fixes
-DescriptionXX
+### Bug fix
+A Bug fixes is a correction to an error, flaw, failure or fault in a computer program or system that causes it to produce an incorrect or unexpected result, or to behave in unintended ways.
 
-* Bug fixes have a Steps to Reproduce
+* Bug fixes have a _Steps to Reproduce_
 
 ### Spike
-DescriptionXX
+Spikes are research tickets, where we try to define a problem, identify possible solutions, or try out a new tool/method. Spikes typically answer how we should progress on an issue, e.g. how to complete a task or which feature to implement.
 
 ### Epics
-DescriptionXX
+Epics are tickets which group other tickets with relevant aims. Epics have to align with Sprint goals, or a recurring type of work (e.g. "Management tickets"). Each ticket should have a single epic.
 
-* Epics have the only description
+* Epics only have a description.
 * The epics should not be pointed. Its overall point is the summation of all points of related tickets.
-
-Possible stories
-
-	Bug fixing -> Bug Fixing
-
-	Problem definition/refinement/elaboration -> Spike
-
-	Experimentation
-		Running the experiments -> Task
-		Model evaluation -> Task
-
-	Data Ops
-		Data exploration -> Feature/Task
-		Dataset creation -> Task
-
-	Visualizations (Data, Results, Model/Methods...) -> Task
-
-	Documentation generation
-		Blog -> Task
-		Academic Paper -> Task
-		Docstring
-
-	Research -> Spike
-		Tool/functionality review -> Spike
-		Literature review -> Spike
-
-	Application -> Feature/Task/Spike
-		Music Synthesis
-		Demo
-
-Means to an end
-	Coding related
-		Feature Development -> Feature
-		Task completion -> Task
-		Bug fixing
-		Testing
-
-Ticket types
-	
-
-		
-		
-	
-
-	Task
-		Reason
-		Steps/Design
-		Acceptance Criteria
-		Outcome
-			Deliverables, if applicable
-			Documentation, if applicable
-
-	Spike
-		Reason
-		Steps/Design
-		Acceptance Criteria
-		Outcome
-
-	Bug fix
-		Reason
-		Steps to Produce
-		Steps to Fix
-		Acceptance Criteria
-		Outcome
-
-	Epic
-		Description
