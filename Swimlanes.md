@@ -2,9 +2,7 @@ Swimlanes show in which stage a ticket is. They allow us track how each ticket i
 
 Swimlanes typically follow the consensus built around [Definition of Ready](../Definition-of-Ready) (DOR) and [Definition of Done](../Definition-of-Done) (DOD). The current sequence has been created from the discussions, which took place in Sprint 0 between @sertansenturk and @hedonistrh.
 
-Below you can find the swimlanes, and what each (type of) ticket has to fulfil to progress to the next lane.
-
-[Epic](#epic) | [Backlog](#backlog) | [Sprint Backlog](#Sprint-Backlog) | [In Progress](#In-Progress) | [Under Review](#Under-Review) | [Integration](#Integration) | [Closed](#Closed)
+The table below summarizes the swimlanes, and what each ticket has to fulfil to progress to the next lane.
 
 |                    | __Summary__                                                                                               | __Criteria to Move to__                                                   | __Criteria to Keep in__                                                                                      | __Criteria to Drop From__                                                                                                                                                                                                                                |
 |--------------------|-----------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
